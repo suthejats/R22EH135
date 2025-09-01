@@ -1,0 +1,20 @@
+{
+  "name": "affordmed-logging-project",
+  "version": "1.0.0",
+  "description": "AFFORDMED Campus Hiring Evaluation - Logging Middleware Project",
+  "private": true,
+  "workspaces": [
+    "logging-middleware",
+    "backend",
+    "frontend"
+  ],
+  "scripts": {
+    "dev:backend": "cd backend && npm run dev",
+    "dev:frontend": "cd frontend && npm run dev",
+    "build": "npm run build --workspaces",
+    "test": "npm run test --workspaces"
+  },
+  "keywords": ["logging", "middleware", "affordmed", "evaluation"],
+  "author": "",
+  "license": "MIT"
+}
